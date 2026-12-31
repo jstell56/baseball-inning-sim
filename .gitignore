@@ -1,2 +1,5 @@
 *.exe
-.vscode
+/baseball-inning-sim
+coverage.out
+.vscode/
+.DS_Store
