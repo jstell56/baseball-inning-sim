@@ -56,3 +56,7 @@ go vet ./...
 # Check for known Go stdlib/toolchain vulnerabilities (optional CLI)
 go run golang.org/x/vuln/cmd/govulncheck@latest ./...
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
